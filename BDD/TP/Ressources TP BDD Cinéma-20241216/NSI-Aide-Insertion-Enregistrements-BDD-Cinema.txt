@@ -1,0 +1,61 @@
+# Valeurs des champs à insérer dans la relation "acteur"
+
+(1,"MONTAND","Yves"),
+(2,"SIGNORET","Simone"),
+(3,"YANNE","Jean"),
+(4,"AUDRAN","Stéphane"),
+(5,"DELON","Alain"),
+(6,"BOURVIL","Bourvil"),
+(7,"BLANCHE","Françis"),
+(8,"POIRET","Jean"),
+(9,"PICCOLI","Michel"),
+(10,"SCHNEIDER","Romy"),
+(11,"LEAUD","Jean-Pierre"),
+(12,"JADE","Claude"),
+(13,"DE FUNES","Louis"),
+(14,"FREY","Samy")
+
+# Valeurs des champs à insérer dans la relation "film"
+
+(1,"L'aveu","Costa-Gavras",1970),
+(2,"Le Boucher","CHABROL",1970),
+(3,"Le cercle rouge","MELVILLE",1970),
+(4,"Ces messieurs de la gâchette","RAOUL",1970),
+(5,"Les choses de la vie","SAUTET",1970),
+(6,"Domicile conjugal","TRUFFAUT",1970),
+(7,"L'étalon","MOCKY",1970),
+(8,"L'Homme orchestre","KORBER",1970),
+(9,"Max et les ferrailleurs","SAUTET",1971),
+(10,"La veuve Couderc","GRANIER-DEFERRE",1971),
+(11,"César et Rosalie","SAUTET",1972)
+
+# Valeurs des champs à insérer dans la relation "seance"
+
+
+("Gaumont",4,"15:00"),
+("Gaumont",2,"17:00"),
+("Gaumont",10,"19:30"),
+("Gaumont",7,"22:00"),
+("Chatelet",8,"15:00"),
+("Chatelet",1," 17:00"),
+("Chatelet",11," 19:30"),
+("Chatelet",6," 22:00"),
+("Forum Arc-en-ciel",7," 15:00"),
+("Forum Arc-en-ciel",3," 17:00"),
+("Forum Arc-en-ciel",9," 19:30"),
+("Forum Arc-en-ciel",5," 22:00")
+
+# Valeurs des champs à insérer dans la relation "coordonnee"
+
+("Gaumont","127, rue de Rivoli 75100 Paris",0180584365),
+("Chatelet","57, rue des rosiers 75200 Paris ",0180604365),
+("Forum Arc-en-ciel"," 25, Cité des halles",0175804374)
+
+# Valeurs des champs à insérer dans la relation "jouedans"
+
+(1,1),(2,1),(3,2),(4,2),(5,3),(6,3),(7,4),(8,4),(9,5),(10,5),(11,6),
+(12,6),(6,7),(7,7),(13,8),(9,9),(10,9),(2,10),(5,10),(1,11),(10,11),
+(14,11)
+
+
+

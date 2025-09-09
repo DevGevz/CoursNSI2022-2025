@@ -1,0 +1,52 @@
+def ajoute_dico(d1, d2):
+    d= {}
+    if d1 == {}:
+        premier = d2
+        second = d1
+    else:
+        premier = d1
+        second = d2
+    
+    for i in premier.keys():
+        d[i] = premier[i]
+        for j in second.keys():
+            if i==j:
+                d[j] =premier[i]+second[j]
+            else:
+                d[j] = second[j]
+    return d
+
+print(ajoute_dico({1:5, 2:7}, {2:9, 3:11}))
+print(ajoute_dico({}, {2:9, 3:11}))
+print(ajoute_dico({1:5, 2:7}, {}))
+print(ajoute_dico({}, {}))
+
+
+
+# def ajoute_dico(d1, d2):
+#     d= {}
+#     for i in d1.keys():
+#         d[i] = d1[i]
+#         for j in d2.keys():
+#             d[j] = d2[j]
+#             if i==j:
+#                 d[j] =d1[i]+d2[j]
+#     return d
+
+# print(ajoute_dico({1:5, 2:7}, {2:9, 3:11}))
+
+
+# def ajoute_dico(d1, d2):
+#     d= {}
+#     for i in d1.keys():
+#         d[i]=0
+#         for j in d2.keys():
+#                 d[j]=0
+#                 if i == j:
+#                     d[j] =d1[i]+d2[j]
+#                 else:
+#                     d[i]= d1[i]
+#                     d[j]=d2[j]
+        
+#     print(d)
+# ajoute_dico({1:5, 2:7}, {2:9, 3:11})

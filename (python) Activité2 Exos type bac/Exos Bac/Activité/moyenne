@@ -1,0 +1,56 @@
+# DEBUT
+
+# Définir moyenne(notes):
+#     somme <-- 0
+#     diviseur <-- 0
+#     pour chaque couple d'indice i de notes allant de 0 à longueur de notes:
+#         Note <-- notes[i][0]
+#         Coef <-- notes[i][1]
+#         NoteAdd <-- Note*Coef
+#         somme <-- somme+ NoteAdd
+#         diviseur+= Coef
+
+#     Final_Res <-- somme/diviseur
+#     retourner Final_Res
+
+# FIN
+print("------------------------------------------------------")
+print("----------------------Version 1:----------------------")
+print("------------------------------------------------------")
+
+def moyenne(notes):
+    somme =0
+    SumCoef =0
+    for i in range(0, len(notes)):
+        Note = notes[i][0] #Note de l'élève
+        Coef =notes[i][1]   #coef de la note
+        print(Note, Coef)
+        NoteReel = Note * Coef
+        somme+=NoteReel
+        SumCoef += Coef
+    Final_Res = somme/SumCoef
+    return Final_Res
+
+print("-->",moyenne([(20.0, 1),(17.0, 1),(9.0, 2)]))
+print("------------------------------------------------------")
+print("----------------------Version 2:----------------------")
+print("------------------------------------------------------")
+
+def moyennev2(notes):
+    somme =0
+    SumCoef =0
+    for i in range(0, len(notes)):
+        print(notes[i][0] , notes[i][1])                   #Note de l'élève #coef de la note
+        somme += notes[i][0]  * notes[i][1]                  #Note de l'élève #coef de la note
+        SumCoef += notes[i][1]
+    return somme/SumCoef
+
+print("-->",moyennev2([(20.0, 1),(17.0, 1),(9.0, 2)]))
+
+# notes = [(2,3), (2, "brot"), (5,8)]
+# print(notes[1][1])
+
+        # notes[0][0]*notes[0][1]
+        # notes[1][0]*notes[1][1]
+        # notes[2][0]*notes[2][1]
+        # notes[3][0]*notes[3][1]
